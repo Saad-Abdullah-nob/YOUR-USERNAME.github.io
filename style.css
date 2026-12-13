@@ -1,0 +1,99 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    padding: 30px;
+    background-color: grey;
+}
+
+h1 {
+    color: #222;
+}
+
+.social-section {
+    max-width: 450px;
+    margin: 30px auto;
+}
+
+.social-section h2 {
+    margin-bottom: 25px;
+}
+
+.social {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.gmail {
+    background: rgb(139, 97, 0);
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    margin: 12px 0:
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+}
+
+
+.social i {
+    font-size: 28px;
+    width: 35px;
+}
+
+.social span {
+    margin-left: auto;
+    font-size: 12px;
+}
+
+.social:hover {
+    transform: translateY(-4px);
+    opacity: 0.85;
+}
+
+.instagram {
+    background: #C13584;
+}
+
+.facebook {
+    background: #1877F2;
+}
+
+.snapchat {
+    background: rgb(205, 205, 72);
+}
+
+.threads {
+    background: plum;
+}
+
+.youtube {
+    background: #FF0000;
+}
+.whatsapp {
+    background: green;
+}
+.whatsapp {
+    background: #25D366;
+}
+
+.whatsapp:hover {
+    background: #128C7E;
+}
+
+.Gmail:hover {
+    background: #128C7E;
+}
+.tiktok {
+    background: black;
+}
